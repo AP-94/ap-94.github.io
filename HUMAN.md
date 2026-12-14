@@ -4,7 +4,7 @@ Visitors can get to know Alessandro and explore his projects through an interact
 
 ## How it works
 
-Edit the introduction, app descriptions, and destinations in `index.html`. The catalog works as plain HTML. `home-screen.js` uses each catalog entry with a `data-preview` attribute to build the interactive launcher. Each preview opens inside the illustrated phone and links to the real project. The clock uses Madrid local time. Layout lives in `styles.css` and optimized artwork in `assets/portfolio/`.
+Edit the introduction, app descriptions, and destinations in `index.html`. The catalog works as plain HTML. `home-screen.js` uses each catalog entry with a `data-preview` attribute to build the interactive launcher. Only feature iOS apps with a current public App Store listing. Verify the app ID, developer, and availability with Apple when changing the catalog. Each phone preview links directly to the App Store. MoneyDuo has its own web project feature and public demo. The clock uses Madrid local time. Layout lives in `styles.css` and optimized artwork in `assets/portfolio/`.
 
 ## Deploying changes
 

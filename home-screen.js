@@ -36,7 +36,7 @@ for (const project of document.querySelectorAll('[data-preview]')) {
     preview.querySelector('.preview-icon').src = icon;
     preview.querySelector('.preview-copy').textContent = project.querySelector('p').textContent;
     previewLink.href = link.href;
-    previewLink.textContent = link.hostname === 'apps.apple.com' ? 'View on App Store ↗' : 'Visit project site ↗';
+    previewLink.textContent = 'View on App Store ↗';
     previewShot.src = 'assets/portfolio/' + project.dataset.preview + '.webp';
     previewShot.alt = title + ' app preview';
     home.hidden = true;

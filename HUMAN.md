@@ -1,14 +1,14 @@
 # Alessandro Pace’s portfolio
 
-The homepage introduces Alessandro, features two independent iOS projects, and links to his other apps, professional profiles, and email.
+Visitors can get to know Alessandro and explore his projects through an interactive iPhone home screen or the app catalog.
 
 ## How it works
 
-The site is static HTML and CSS. Edit the introduction and catalog in `index.html`, the layout in `styles.css`, and the project artwork in `assets/portfolio/`. Each app links to its current App Store listing or public project site.
+Edit the introduction, app descriptions, and destinations in `index.html`. The catalog works as plain HTML. `home-screen.js` uses each catalog entry with a `data-preview` attribute to build the interactive launcher. Each preview opens inside the illustrated phone and links to the real project. The clock uses Madrid local time. Layout lives in `styles.css` and optimized artwork in `assets/portfolio/`.
 
 ## Deploying changes
 
-Preview `index.html` in a browser and check the narrow and wide layouts. Push the reviewed change to `main`. GitHub Pages publishes the repository root automatically. Check the Pages build and visit https://ap-94.github.io/ to confirm the update.
+Preview `index.html` in a browser and check the narrow and wide layouts. Open an app preview, follow its project link, and check that Home screen and Escape return to the launcher. Push the reviewed change to `main`. GitHub Pages publishes the repository root automatically. Check the Pages build and visit https://ap-94.github.io/ to confirm the update.
 
 ## Hotfixes and operations
 
